@@ -1,6 +1,8 @@
 # pyramid-surveymonkey-example
 A boiler plate web app that connects to the SurveyMonkey v3 API
 
+**Python version:** the pinned packages need Python 3.10 or 3.11. Pyramid 1.9 does not run on Python 3.12 or newer. The install steps below were written for Python 3.7, so pick a 3.10 or 3.11 installer instead.
+
 ## Install Python 3.7 & pip
 ### Windows Instructions
 Python 3.7 can be installed along with pip with one of the links below.
